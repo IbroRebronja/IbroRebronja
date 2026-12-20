@@ -10,9 +10,11 @@
  
 ![Cover Banner](https://media.licdn.com/dms/image/v2/D4D16AQE5NvUNGJ83Sw/profile-displaybackgroundimage-shrink_350_1400/B4DZpksMznGkAY-/0/1762625903108?e=1796256000&v=beta&t=ySc-zblVcPAVvdL6iYpMGxzKr0SjumIwjAiufch4kQI)
 
-- 👋 Hi, I’m Ibro Rebronja @IbroRebronja
+- 👋 Hi, I’m Ibro Rebronja @IbroRebronja.
 
 - 👀 Driven by a passion for Front End Development, Back End Development, Full Stack Web Development and tackling challenging and impactful development/engineering projects and tickets.
+
+- 📖 Fluent in German and English.
 
 - 📫 How to reach me:
     - **rebronjaibro@gmail.com**
